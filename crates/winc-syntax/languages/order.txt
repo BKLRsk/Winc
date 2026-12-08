@@ -39,6 +39,7 @@ matlab
 clojure
 ocaml
 fsharp
+pascal
 shell
 fish
 powershell
