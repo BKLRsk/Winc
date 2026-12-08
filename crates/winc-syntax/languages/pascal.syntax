@@ -1,0 +1,8 @@
+language pascal
+name Pascal
+extensions pas pp
+comment line "//"
+comment block "{" "}"
+comment block "(*" "*)"
+  
+limn pascal
